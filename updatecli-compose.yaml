@@ -42,4 +42,4 @@ policies:
 
   - name: Install Typos
     id: typos
-    policy: ghcr.io/updatecli/policies/typos/githubaction:0.2.0@sha256:95dc62b5a9205df58c39f4070af488d74e757fcf9df4c99a9bd22ce8b95e1b11
+    policy: ghcr.io/updatecli/policies/typos/githubaction:0.3.0@sha256:9c1c46be94c76cc5a18afc968b42eebd187390a3de0b912734b97a405fa7e5c5
